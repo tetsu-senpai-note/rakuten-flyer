@@ -216,6 +216,9 @@ details .inner{padding:4px 16px 14px}
 .care b{color:var(--red)}
 .pt{background:var(--soft);border:1px solid var(--line)}
 .good p:last-child,.care p:last-child,.pt p:last-child{margin-bottom:0}
+.boxttl{font-size:16.5px;font-weight:800;margin:0 0 10px;letter-spacing:-.015em;color:var(--navy)}
+.care .boxttl{color:var(--red)}
+.good .boxttl{color:var(--green)}
 
 /* ---------- ポイントカード ---------- */
 .pts{display:grid;gap:11px;margin:18px 0 22px}
