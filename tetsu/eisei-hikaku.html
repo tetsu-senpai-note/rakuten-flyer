@@ -1,304 +1,395 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>現場のてつ先輩｜衛生管理者の通信講座、SATとアガルートを比べた（PR）</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="mk.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
-<link rel="stylesheet" href="tetsu.css?v=20261129a">
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>現場のてつ先輩｜衛生管理者を、働きながら取る（PR）</title>
+<meta name="description" content="仕事を続けながら衛生管理者を取りたい人へ。SATの通信講座で何が手に入るのかを、公式サイトに書いてあることだけで整理しました。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-/* 比較ページだけの追加 */
-.pick{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:20px 0}
-.pick .c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
-  padding:18px 15px;box-shadow:var(--sh-2);display:flex;flex-direction:column}
-.pick .c .lb{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin:0 0 8px}
-.pick .c .nm{font-size:19px;font-weight:900;margin:0 0 2px;color:var(--navy);letter-spacing:-.025em}
-.pick .c .pz{font-size:24px;font-weight:900;margin:10px 0 0;letter-spacing:-.03em;line-height:1.2}
-.pick .c .pz em{font-style:normal;font-size:13px;font-weight:700;color:var(--muted)}
-.pick .c .sb{font-size:13px;line-height:1.75;color:var(--ink2);margin:9px 0 0;flex:1}
-.pick .c .go2{display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;
-  font-size:13.5px;font-weight:800;padding:11px 8px;border-radius:9px;margin:13px 0 0;letter-spacing:.01em}
-.pick .c .go2:hover{background:var(--navy-l)}
+:root{
+  --ink:#1b2333; --ink2:#3d475c; --muted:#6c7689;
+  --navy:#16274d; --navy-d:#0e1b36; --navy-l:#2a4480;
+  --gold:#f5c518; --gold-d:#d9a800;
+  --bg:#f4f1ea; --card:#fff; --line:#e7e2d6; --soft:#faf8f3;
+  --red:#c0392b; --green:#15715a;
+  --r:18px; --r-s:11px;
+  --sh1:0 1px 2px rgba(22,39,77,.06);
+  --sh2:0 4px 14px rgba(22,39,77,.09);
+  --sh3:0 10px 30px rgba(22,39,77,.14);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;
+  font-size:15.5px; line-height:1.95; letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;background:var(--bg)}
+.pad{padding:0 18px}
 
-.d3{display:grid;gap:12px;margin:18px 0}
-.d3 .r{background:var(--card);border:1px solid var(--line);border-radius:var(--r-s);
-  padding:0;box-shadow:var(--sh-1);overflow:hidden}
-.d3 .r .hd{background:var(--soft);border-bottom:1px solid var(--line);padding:11px 16px;
-  font-size:15.5px;font-weight:800;letter-spacing:-.015em;color:var(--navy)}
-.d3 .r .hd b{display:inline-block;width:21px;height:21px;border-radius:50%;background:var(--navy);
-  color:#fff;font-size:12px;text-align:center;line-height:21px;margin-right:9px;font-weight:900}
-.d3 .r .bd2{display:grid;grid-template-columns:1fr 1fr}
-.d3 .r .bd2 > div{padding:14px 15px;font-size:14px;line-height:1.8}
-.d3 .r .bd2 > div:first-child{border-right:1px solid var(--line)}
-.d3 .r .bd2 .w{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--muted);
-  display:block;margin:0 0 5px}
-.d3 .r .bd2 strong{display:block;font-size:16px;font-weight:900;letter-spacing:-.02em;margin:0 0 3px}
-.d3 .r .ft2{border-top:1px solid var(--line);background:#fcfbf8;padding:11px 15px;
-  font-size:13px;line-height:1.8;color:var(--ink2)}
-.d3 .r .ft2 b{color:var(--navy)}
+/* PRの帯 */
+.prbar{
+  background:#fdf3c9; color:#5a4a00; text-align:center;
+  font-size:12.5px; font-weight:700; padding:9px 14px; line-height:1.6;
+  border-bottom:1px solid #eadfb8;
+}
 
-.warn{background:#fdf5f3;border:1px solid #f0d0ca;border-radius:var(--r);padding:19px 18px;margin:20px 0}
-.warn p.t{font-size:16.5px;font-weight:900;color:var(--red);margin:0 0 11px;letter-spacing:-.02em}
-.warn ol{padding-left:0;list-style:none;counter-reset:w;margin:0 0 12px}
-.warn ol li{counter-increment:w;position:relative;padding:0 0 9px 31px;font-size:15px;line-height:1.8}
-.warn ol li::before{content:counter(w);position:absolute;left:0;top:3px;width:21px;height:21px;
-  background:var(--red);color:#fff;border-radius:50%;text-align:center;line-height:21px;
-  font-size:12px;font-weight:900}
-.warn ol li:last-child{padding-bottom:0}
-.warn p.s{font-size:13.5px;line-height:1.85;color:var(--ink2);margin:0}
-.warn p.s:not(:last-child){margin-bottom:8px}
+/* 見出しの帯 */
+.brand{
+  background:var(--navy); color:#fff; padding:12px 18px;
+  display:flex; align-items:center; gap:10px;
+}
+.brand .mk{width:30px;height:30px;border-radius:50%;background:var(--gold);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center}
+.brand .mk svg{width:17px;height:17px}
+.brand b{font-size:14.5px;font-weight:800;letter-spacing:.02em;display:block;line-height:1.4}
+.brand span{font-size:11px;color:#b9c4dc;display:block;line-height:1.4}
 
-.why{background:#fffdf5;border:1px solid #eadfb8;border-radius:var(--r-s);padding:15px 17px;margin:16px 0}
-.why p{margin:0 0 8px;font-size:14.5px;line-height:1.9}
-.why p:last-child{margin-bottom:0}
-.why p.k{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:#8a6d00;margin:0 0 7px}
-table.cmp th{white-space:nowrap}
-.faq .inner table.cmp{font-size:13px}
-.faq .inner table.cmp th{font-size:12.5px}
-.faq .inner table.cmp .note{font-size:11.5px}
-table.cmp td{vertical-align:top}
+/* ヒーロー */
+.hero{background:linear-gradient(170deg,var(--navy) 0%,var(--navy-d) 100%);color:#fff;padding:30px 18px 34px}
+.hero .tag{
+  display:inline-block; background:var(--gold); color:#2b2000;
+  font-size:11.5px; font-weight:800; padding:4px 11px; border-radius:99px; letter-spacing:.04em;
+}
+.hero h1{
+  font-size:28px; line-height:1.45; font-weight:900; margin:14px 0 0; letter-spacing:-.02em;
+}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(245,197,24,.45) 62%)}
+.hero p{font-size:14.5px; color:#cfd8ea; margin:14px 0 0; line-height:1.9}
+.hero .by{
+  margin-top:20px; display:flex; align-items:center; gap:10px;
+  font-size:12px; color:#aab6cf; line-height:1.6;
+}
+.hero .by .av{width:34px;height:34px;border-radius:50%;background:var(--gold);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center}
+.hero .by .av svg{width:19px;height:19px}
+
+/* 共通の節 */
+section{padding:32px 0 4px}
+h2{
+  font-size:21px; font-weight:900; line-height:1.5; margin:0 0 6px;
+  letter-spacing:-.02em; color:var(--navy);
+}
+h2 .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:25px;height:25px;border-radius:7px;background:var(--navy);color:#fff;
+  font-size:13px;font-weight:800;margin-right:9px;vertical-align:2px;
+}
+.sub{font-size:13px;color:var(--muted);margin:0 0 16px;line-height:1.85}
+p{margin:0 0 14px}
+
+/* 悩みのリスト */
+.pains{list-style:none;padding:0;margin:0}
+.pains li{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r-s);
+  padding:13px 15px 13px 42px; margin-bottom:9px; position:relative;
+  font-size:14.5px; line-height:1.8; box-shadow:var(--sh1);
+}
+.pains li::before{
+  content:""; position:absolute; left:15px; top:19px;
+  width:15px;height:15px;border-radius:50%;
+  background:#fde8e5; border:2px solid var(--red);
+}
+.pains li b{color:var(--red)}
+
+/* 転換 */
+.turn{
+  text-align:center; padding:22px 0 4px;
+}
+.turn .ar{font-size:26px;color:var(--navy-l);line-height:1;margin-bottom:8px}
+.turn p{font-size:17px;font-weight:800;color:var(--navy);line-height:1.7;margin:0}
+.turn p em{font-style:normal;background:linear-gradient(transparent 60%,rgba(245,197,24,.5) 60%)}
+
+/* 手に入るもの */
+.gets{display:grid;gap:12px;margin:4px 0 0}
+.get{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  padding:17px 17px 16px; box-shadow:var(--sh2);
+}
+.get .t{
+  font-size:16.5px;font-weight:800;color:var(--navy);margin:0 0 8px;line-height:1.55;
+  display:flex;gap:9px;align-items:flex-start;
+}
+.get .t .ic{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#eef1f8;
+  display:flex;align-items:center;justify-content:center;margin-top:1px;
+}
+.get .t .ic svg{width:15px;height:15px;stroke:var(--navy-l);fill:none;stroke-width:1.9;
+  stroke-linecap:round;stroke-linejoin:round}
+.get p{font-size:14px;line-height:1.85;margin:0;color:var(--ink2)}
+.get p+p{margin-top:8px}
+.get .src{font-size:11.5px;color:var(--muted);margin-top:9px;line-height:1.65}
+.mk{background:linear-gradient(transparent 60%,rgba(245,197,24,.55) 60%);font-weight:700}
+
+/* 声 */
+.voices{display:grid;gap:11px}
+.voice{
+  background:var(--soft); border:1px solid var(--line); border-left:3px solid var(--gold);
+  border-radius:0 var(--r-s) var(--r-s) 0; padding:14px 15px;
+}
+.voice p{font-size:14.5px;line-height:1.85;margin:0 0 7px;font-weight:700;color:var(--ink)}
+.voice .who{font-size:11.5px;color:var(--muted);margin:0;line-height:1.6}
+.note{
+  font-size:12px;color:var(--muted);line-height:1.8;margin:12px 0 0;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--r-s);padding:11px 13px;
+}
+
+/* 不安 */
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r-s);
+  margin-bottom:9px;overflow:hidden;box-shadow:var(--sh1);
+}
+summary{
+  list-style:none;cursor:pointer;padding:14px 15px;font-size:14.5px;font-weight:800;
+  color:var(--navy);line-height:1.7;display:flex;justify-content:space-between;gap:10px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--navy-l);font-size:16px;flex:0 0 auto}
+details[open] summary::after{content:"−"}
+details .in{padding:0 15px 15px;font-size:14px;line-height:1.85;color:var(--ink2)}
+details .in p{margin:0 0 10px}
+details .in p:last-child{margin:0}
+
+/* 値段 */
+.price{
+  background:var(--card);border:2px solid var(--navy);border-radius:var(--r);
+  padding:20px 18px;text-align:center;box-shadow:var(--sh3);
+}
+.price .lb{font-size:12.5px;color:var(--muted);margin:0 0 4px;font-weight:700}
+.price .pz{font-size:40px;font-weight:900;color:var(--navy);line-height:1.15;margin:0;letter-spacing:-.03em}
+.price .pz em{font-style:normal;font-size:17px;font-weight:800;margin-left:3px}
+.price .bk{font-size:12.5px;color:var(--ink2);margin:7px 0 0;line-height:1.7}
+.price .row{
+  display:flex;justify-content:space-between;gap:10px;font-size:13px;
+  border-top:1px solid var(--line);padding:9px 0 0;margin-top:14px;text-align:left;line-height:1.7;
+}
+.price .row b{color:var(--navy);flex:0 0 auto}
+.price .row span{color:var(--ink2);text-align:right}
+
+/* ボタン */
+.cta{margin:18px 0 0}
+.cta .lead{
+  background:var(--soft);border-left:3px solid var(--navy-l);
+  border-radius:0 var(--r-s) var(--r-s) 0;padding:13px 15px;margin:0 0 13px;
+  font-size:14px;line-height:1.85;
+}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(180deg,#2f8f6d,#15715a);color:#fff;text-decoration:none;
+  font-size:16.5px;font-weight:800;padding:17px 16px;border-radius:14px;
+  box-shadow:0 5px 0 #0e5542,0 10px 22px rgba(21,113,90,.3);
+  letter-spacing:.01em;line-height:1.5;text-align:center;
+}
+.btn .arw{font-size:18px}
+.cta .fine{font-size:11.5px;color:var(--muted);text-align:center;margin:11px 0 0;line-height:1.75}
+
+/* 著者 */
+.author{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:17px;display:flex;gap:12px;margin:30px 0 0;box-shadow:var(--sh1);
+}
+.author .av{width:48px;height:48px;border-radius:50%;background:var(--gold);flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center}
+.author .av svg{width:26px;height:26px}
+.author .nm{font-size:15px;font-weight:800;margin:0;color:var(--navy);line-height:1.5}
+.author .rl{font-size:12px;color:var(--muted);margin:1px 0 7px;line-height:1.6}
+.author p{font-size:13.5px;line-height:1.85;margin:0;color:var(--ink2)}
+
+footer{
+  background:var(--navy);color:#aab6cf;font-size:11.5px;line-height:1.9;
+  padding:22px 18px 28px;margin-top:30px;
+}
+footer b{color:#fff}
+@media (min-width:600px){
+  .hero h1{font-size:31px}
+  body{font-size:16px}
+}
 </style>
-</head><body>
+</head>
+<body>
+<div class="wrap">
 
 <div class="prbar">このページには広告（PR）が含まれます</div>
 
-<div class="site"><div class="in">
-<a class="logo" href="./"><img class="mk" src="mk.svg" alt=""><b>現場のてつ先輩<span>辞めずにスキルアップ</span></b></a>
-</div></div>
+<div class="brand">
+  <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="#16274d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 5v2"/></svg></span>
+  <span><b>現場のてつ先輩</b><span>辞めずにスキルアップ</span></span>
+</div>
 
 <div class="hero">
-<span class="cat">2つを比べる（PR）</span>
-<h1>衛生管理者の通信講座、<br>SATとアガルートを<br>比べてみた</h1>
-<div class="meta"><img class="av" src="tetsu-icon.jpg" alt="現場のてつ先輩のアイコン"><span><b>現場のてつ先輩</b>（製造・物流系の現場で25年／40代の会社員）<br>2026年11月29日 公開／2026年12月1日 更新<br><span class="note">中の情報を確かめた日は2026年11月29日、値段をもう一度見た日は2026年12月1日です</span></span></div>
+  <span class="tag">衛生管理者 ／ 働きながら取る</span>
+  <h1>分厚い参考書で<br>止まったままなら、<br><em>128ページから</em>でいい。</h1>
+  <p>仕事を続けながら衛生管理者を取りたい人へ。<br>SATの通信講座で<b style="color:#fff">実際に何が手に入るのか</b>を、公式サイトに書いてあることだけで整理しました。</p>
+  <div class="by">
+    <span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="#16274d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 5v2"/></svg></span>
+    <span>現場のてつ先輩（製造・物流系の現場で25年／40代の会社員）<br>第一種衛生管理者を持っています・2026年12月1日</span>
+  </div>
 </div>
 
-<main>
+<div class="pad">
 
-<div class="lead">
-<p>衛生管理者を講座で勉強すると決めたあと、<b class="mk-y">どこで買うかで止まる</b>人が多いと思います。よく名前が出る2つを並べました。</p>
-<p>俺は第一種を持っています。<b>取ってよかったと思っている資格のひとつ</b>です。今回この2つの公式サイトを読んでみて、<b class="mk-y">値段の表示だけでは分からない条件がいくつもある</b>と思いました。そこを並べたのが、このページです。</p>
+<section>
+  <h2>こういう所で止まっていませんか</h2>
+  <ul class="pains">
+    <li>参考書を買ったけど、<b>分厚すぎて開かなくなった</b></li>
+    <li>帰ってから机に向かう体力が、正直もう<b>残っていない</b></li>
+    <li>会社から言われて受けるのに、<b>何から手を付けるか分からない</b></li>
+    <li>一度落ちていて、<b>また同じ金を出すのが怖い</b></li>
+  </ul>
+
+  <div class="turn">
+    <div class="ar">↓</div>
+    <p>どれも、<em>教材の厚さと、やめ方</em>で<br>だいぶ変わります。</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">1</span>払うと、何が手に入るか</h2>
+  <p class="sub">ぜんぶ、SATの公式サイトに書いてあることです。2026年11月29日と12月1日に確かめました。</p>
+
+  <div class="gets">
+
+    <div class="get">
+      <p class="t"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4.5A2 2 0 0 1 7 3h12v15H7a2 2 0 0 0-2 2z"/><path d="M5 19.5A2 2 0 0 1 7 18h12v3H7a2 2 0 0 1-2-1.5z"/><path d="M9 8h6"/></svg></span>読む冊子は<span class="mk">128ページ</span></p>
+      <p>第二種で、インプットの冊子が128ページ。ほかに解く側のアウトプット38ページ、過去問10回分、解答解説集が届きます。</p>
+      <p>テキストは「業界初のフルカラー」で、説明は講義に回して<b>図や語呂合わせを多く入れている</b>と書かれています。</p>
+      <p class="src">※厚い教材でじっくりやりたい人には、逆に物足りないかもしれません。</p>
+    </div>
+
+    <div class="get">
+      <p class="t"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>スマホ1台で進められる</p>
+      <p>講義は<b>1本10〜20分前後</b>。<span class="mk">1倍・1.5倍・2倍</span>の倍速つき。<b>講義の背景に手元のテキストが映る</b>ので、電車で冊子を広げられなくても追えます。</p>
+      <p>タップで隠れる<b>暗記カード</b>と、どこまで進んだか分かる「学習状況機能」もあります。音声は落とせるので、移動中や家事の合間に流すこともできます（運転中は別です）。</p>
+      <p class="src">※動画そのものは落とせません。見るときはネットにつなぐ形です。</p>
+    </div>
+
+    <div class="get">
+      <p class="t"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-4 4z"/><path d="M8.5 9.5h7"/><path d="M8.5 12.5h4"/></svg></span>写真を撮って質問できる</p>
+      <p>分からない所を<b>スマホで撮って送る</b>形です。<span class="mk">10回まで無料</span>で、<b>同じ質問の追加分は回数に数えません</b>（超えた分は1回500円）。</p>
+      <p>問題そのものだけでなく、<b>勉強の進め方の相談もできる</b>と書かれています。</p>
+    </div>
+
+    <div class="get">
+      <p class="t"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M6 3.5V8h4.5"/></svg></span>落ちても、終わりにならない</p>
+      <p><b>不合格通知書を見せると、質問できる回数が元に戻ります。</b>視聴できる期間も、期限から6か月延びます。</p>
+      <p class="src">※戻るのは回数と期間で、お金ではありません。</p>
+    </div>
+
+    <div class="get">
+      <p class="t"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7.5h16v12.5H4z"/><path d="M4 12.5h16"/><path d="M9 7.5V5.2A1.2 1.2 0 0 1 10.2 4h3.6A1.2 1.2 0 0 1 15 5.2V7.5"/></svg></span>始める前なら、引き返せる</p>
+      <p>商品が届いてから<b>30日以内</b>にメールか電話で連絡し、<span class="mk">まだ有料の講義を見ていなければ</span>返金されます。</p>
+      <p class="src">※見てしまったあとは使えない保証です。合うかどうかは先に確かめてください。</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">2</span>買った人が書いていること</h2>
+  <p class="sub">SATの公式サイトの「合格者の声」と「お客様の声」に載っているものです。</p>
+
+  <div class="voices">
+    <div class="voice">
+      <p>「こんな薄くていいのかなと、思ったのが最初でしたね」</p>
+      <p class="who">SAT公式サイト「合格者の声」より（インタビュー動画あり）</p>
+    </div>
+    <div class="voice">
+      <p>「良かった点はテキストが薄かったこと！」</p>
+      <p class="who">事務のお仕事の女性／SAT公式サイト「お客様の声」（第一種衛生管理者）より</p>
+    </div>
+    <div class="voice">
+      <p>「ポイントを押さえた解説や傾向を教えてくれている部分はよかった。」</p>
+      <p class="who">医療介護のお仕事の男性／SAT公式サイト「お客様の声」より</p>
+    </div>
+    <div class="voice">
+      <p>「50歳の会社員です。第一種衛生管理者試験に合格しました。」</p>
+      <p class="who">SAT公式サイト「合格者の声」より</p>
+    </div>
+  </div>
+
+  <p class="note"><b>読むときの注意。</b>どれも<b>売っている側のサイトに載っている声</b>なので、良いものが選ばれている可能性があります。そのまま受け取らず、「自分の場合はどうか」で読んでください。<br>出典：SAT公式サイト「合格者の声」（sat-co.info/ec/eiseikanrisya/review）と「お客様の声」（sat-co.info/reviews）。2026年12月1日に確認。</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>申し込む前に出てくる不安</h2>
+
+  <details>
+    <summary>薄い教材で、本当に足りるのか</summary>
+    <div class="in">
+      <p>公式サイトは「説明は講義で行うために文章を極力カットし、図を多く取り寄せています」と書いています。<b>読む量を減らして、動画で補う作り</b>ということです。</p>
+      <p>足りないと感じたら、過去問集を買い足せばいい話でもあります。先に全部そろえるより、<b>1周できるかどうか</b>の方が大きいと思います。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>いつまでに終わらせればいいのか</summary>
+    <div class="in">
+      <p>見られる期間は<b>購入日から6か月</b>。公式が出している標準の勉強期間も6か月です。<b>締め切りが最初から決まっている</b>ので、ペースは作りやすいと思います。</p>
+      <p>試験日は受ける場所でかなり違います。月1日くらいの所もあれば、東京試験場のように月5〜10日ある所も。オンラインの申し込みは<b>試験日の2か月前から14日前まで</b>で、<b>定員に達すると受付期間中でも締め切られます</b>。受けたい日があるなら、先に日程表を見ておいてください。</p>
+      <p style="font-size:12px;color:#6c7689">出典：公益財団法人 安全衛生技術試験協会（2026年12月1日に確認）。受験手数料は8,800円（令和5年6月1日現在の表示）。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>一括でしか払えないのか</summary>
+    <div class="in">
+      <p>払い方は5つ。クレジットカード・コンビニ・代金引換・ネットバンキング・Amazonアカウント。<b>クレジットカードなら分割払いもできます</b>（金利は自分持ち）。代金引換は手数料440円が別にかかります。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>会社がお金を出してくれる場合もある</summary>
+    <div class="in">
+      <p>衛生管理者は、職場から取るように言われて受ける人が多い資格です。<b>会社が受講料を出してくれる場合があります。</b>自分の財布の話にする前に、一回聞いてみた方がいい。</p>
+      <p>手当が付くかどうかも会社によって違います。持っているだけで付くのか、選任されてはじめて付くのか、そもそも付かないのか。<b>始める前に確かめておかないと、あとでがっかりします。</b></p>
+    </div>
+  </details>
+</section>
+
+<section>
+  <h2><span class="num">4</span>で、いくらか</h2>
+
+  <div class="price">
+    <p class="lb">第二種 Eラーニング講座（税込）</p>
+    <p class="pz">18,150<em>円</em></p>
+    <p class="bk">17,380円 ＋ 送料770円<br><span style="font-size:11.5px;color:#6c7689">※送料は全講座共通のページの表示。Eラーニングだけの場合にかかるかは、申し込む画面で確かめてください</span></p>
+    <div class="row"><b>第一種</b><span>22,550円<br>（21,780円＋送料770円）</span></div>
+    <div class="row"><b>受験手数料</b><span>8,800円<br>（講座とは別に、協会へ）</span></div>
+    <div class="row"><b>確かめた日</b><span>2026年11月29日<br>（値段は12月1日に再確認）</span></div>
+  </div>
+
+  <div class="cta">
+    <div class="lead"><b>「安く始めたい。始める前に引き返せる余地もほしい」なら、ここからです。</b><br>申し込む画面で、<b>届いてから30日以内か</b>・<b>まだ有料の講義を見ていないか</b>──まずこの2つを確かめてください。</div>
+    <a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+2HB1IQ+5TRO+5YZ75" rel="sponsored nofollow noopener" target="_blank">SATの公式サイトを見る（PR）<span class="arw">→</span></a>
+    <p class="fine">値段・条件は、必ず公式サイトの表示で確かめてください。<br><b>今日申し込まないといけない、ということはありません。</b>受ける日が決まっていないなら、先に日程表を見るだけでも十分です。</p>
+  </div>
+  <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BEPQ4+2HB1IQ+5TRO+5YZ75" alt="">
+</section>
+
+<div class="author">
+  <span class="av"><svg viewBox="0 0 24 24" fill="none" stroke="#16274d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 5v2"/></svg></span>
+  <div>
+    <p class="nm">現場のてつ先輩</p>
+    <p class="rl">製造・物流系の現場で25年／40代の会社員</p>
+    <p>資格は「会社を出ても通じるか」で選ぶようにしています。第一種衛生管理者は、取ってよかったと思っている資格のひとつです。</p>
+  </div>
 </div>
 
-<h2>まず、ざっくり</h2>
-<p class="note">第二種・税込・送料まで入れた金額です。並べる順番は<b>安い順</b>。報酬の高い順には並べていません。</p>
-
-<div class="pick">
-<div class="c">
-<p class="lb">安さで選ぶなら</p>
-<p class="nm">SAT</p>
-<p class="pz">18,150<em>円</em><em style="display:block;margin-top:3px">17,380円＋送料770円</em></p>
-<p class="sb">30日間の返金保証がある。紙の冊子のページ数が先に分かる。</p>
-<a class="go2" href="#sat">くわしく見る</a>
-</div>
-<div class="c">
-<p class="lb">問題の量で選ぶなら</p>
-<p class="nm">アガルート</p>
-<p class="pz">26,180<em>円</em><em style="display:block;margin-top:3px">送料は講座代金に込み</em></p>
-<p class="sb">模擬試験と一問一答が付く。0円で中身を試せる。</p>
-<a class="go2" href="#aga">くわしく見る</a>
-</div>
 </div>
 
-<div class="pt">
-<p class="boxttl">迷ったときの決め方</p>
-<p><b>はじめて衛生管理者を受けるなら、まず安い方で十分だと思います。</b>どちらも過去問は付いています。問題を解き足りないと感じたら、そのとき買い足せばいい。</p>
-</div>
-
-<h2>あなたの働き方に合うのは、どっち？</h2>
-<p class="note"><b>お金</b>・<b>すきま時間で進められるか</b>・<b>お金が戻る条件</b>。この3つで比べます。細かい差はほかにもありますが、選ぶときに効くのはここです。</p>
-
-<div class="d3">
-
-<div class="r">
-<p class="hd"><b>1</b>お金</p>
-<div class="bd2">
-<div><span class="w">SAT</span><strong>18,150円</strong>第二種・送料込み</div>
-<div><span class="w">アガルート</span><strong>26,180円</strong>第二種・送料なし</div>
-</div>
-<p class="ft2"><b>差は8,030円。</b>第一種だと 22,550円 と 29,480円 で、差は6,930円。<b>1万円は違いません。</b></p>
-</div>
-
-<div class="r">
-<p class="hd"><b>2</b>すきま時間で進められるか</p>
-<div class="bd2">
-<div><span class="w">SAT</span><strong>音を聞く・冊子を読む</strong>講義は第二種で約7時間。<b>ダウンロードできるのは音声だけ</b>で、倍速の表示は見つかりませんでした。冊子はインプット128ページ、アウトプット38ページ、過去問10回分、解答解説集つき</div>
-<div><span class="w">アガルート</span><strong>スマホで10分ずつ進む</strong>講義は<b>1本10〜20分</b>。<b>9段階の倍速</b>があり、公式アプリに落としておけば<b>電波のない所でも見られます</b>。講義は第二種で約9時間、全問題に解説の講義つき。紙のテキストも届きます</div>
-</div>
-<p class="ft2"><b>動画をすきま時間で見たいなら、倍速とアプリがあるのはアガルート。音で聞きながら手を動かしたいなら、音声を落とせるSAT。</b>どちらも「すきま時間に使えない」わけではなく、<b>使い方が違います</b>。解く量はアガルートの方が多く、そのぶん高い、という関係です。</p>
-</div>
-
-<div class="r">
-<p class="hd"><b>3</b>お金が戻る条件</p>
-<div class="bd2">
-<div><span class="w">SAT</span><strong>30日間の返金保証</strong>合わなければ返せる。ただし<b>有料の講義を見ていないこと</b>が条件</div>
-<div><span class="w">アガルート</span><strong>合格したら全額返金</strong>ただし<b>条件がかなり重い</b>（すぐ下に書きます）</div>
-</div>
-<p class="ft2"><b>向きが逆です。</b>SATは「始める前に引き返せる」、アガルートは「最後まで行って受かったら戻る」。</p>
-</div>
-
-</div>
-
-<div class="warn">
-<p class="t">アガルートの「全額返金」は、3つ全部やらないともらえません</p>
-<ol>
-<li>合格通知書のデータを出す</li>
-<li><b>合格体験記を書いて出す</b></li>
-<li><b>合格者インタビューに出る</b>（Zoomで撮影。名前も出ます）</li>
-</ol>
-<p class="s">ほかにも：あとから公開をやめたいと言うと<b>事務手数料30,000円（税別）</b>／返ってくるのは税抜の金額から<b>源泉所得税</b>（先に引かれる税金）を引いた残り／<b>教育訓練給付金</b>（国が受講料の一部を出す制度）を申請していると対象外／申請は<b>合格発表から1か月以内</b>／特例第一種の講座は対象外。</p>
-<p class="s">公式も「この特典は合格体験記の提出や合格者インタビューの出演に対して原稿料または講演料…をお支払いするもの」と説明しています。</p>
-</div>
-
-<div class="why">
-<p class="k">ここからは先輩の考え</p>
-<p><b>会社に知られたくない人には、この特典は使いにくいです。</b>勉強していることを職場に言っていない人が、顔と名前を出して「合格しました」と話すのは、現実的じゃない。</p>
-<p>だから「<b>タダで受けられる</b>」という書き方はしません。出られる人には大きい特典ですが、出られない人には<b>割引のない通常の値段のまま</b>です。</p>
-</div>
-
-<h2>こういう人はこっち</h2>
-
-<div class="good">
-<p class="boxttl">SATが向いていると思う人</p>
-<ul>
-<li><b>安く済ませたい人</b></li>
-<li><b>買ってから「違った」が怖い人。</b>30日間の返金保証があるのはこちらだけです（<b class="mk-y">有料の講義を見ていないこと</b>、商品到着から30日以内に連絡すること、が条件）</li>
-<li><b>分厚い本を前にすると止まるタイプの人。</b>読む側のインプットの冊子が<b class="mk-y">128ページ</b>。仕事で疲れて帰った日でも手を付けやすい厚さだと思います（ほかに解く側のアウトプット38ページ・過去問10回分・解答解説集が付きます）。逆に<b>分厚い教材でじっくりやりたい人には物足りない</b>かもしれません</li>
-<li><b>落ちても続ける気がある人。</b>不合格通知書を見せると、質問できる回数が戻ります</li>
-</ul>
-</div>
-
-<div class="good">
-<p class="boxttl">アガルートが向いていると思う人</p>
-<ul>
-<li><b>問題をたくさん解きたい人。</b>模擬試験と一問一答が付いて、全問題に解説の講義があります</li>
-<li><b>通勤や休憩の10分を使いたい人。</b>講義は1本10〜20分。9段階の倍速があり、アプリに落としておけば電波のない所でも見られます。<b class="mk-y">カバンから本を出さなくても進められる</b>のが強みです</li>
-<li><b>先に中身を見たい人。</b>サンプル講義とテキストのデータを0円で試せます</li>
-<li><b>合格者インタビューに出てもいい人</b></li>
-<li><b>他校から乗り換える人・家族で受ける人。</b>割引があります（<b>申し込む前</b>に申請が必要）</li>
-</ul>
-</div>
-
-<div class="why">
-<p class="k">ここからは先輩の考え</p>
-<p>衛生管理者は、職場から取るように言われて受ける人が多い資格です。<b>会社がお金を出してくれる場合がある</b>ので、自分の財布の話にする前に、一回聞いてみた方がいいと思います。</p>
-<p>あと、どちらを選んでも<b>受かるかどうかは結局やるかやらないか</b>です。高い方が受かる、ということはないはずです。</p>
-</div>
-
-<h2>細かい違い</h2>
-<p class="note">上の3つで決まる人は、ここは飛ばして大丈夫です。</p>
-
-<div class="faq">
-<details><summary>ぜんぶ並べた表を見る</summary><div class="inner">
-<div class="scroll"><table class="cmp">
-<tr><th></th><th>SAT</th><th>アガルート</th></tr>
-<tr><th>第二種（税込）</th><td>17,380円<br><span class="note">Eラーニング</span></td><td>26,180円<br><span class="note">12/08までの表示</span></td></tr>
-<tr><th>第一種（税込）</th><td>21,780円</td><td>29,480円</td></tr>
-<tr><th>送料</th><td>全国一律770円</td><td>無料<br><span class="note">「送料は講座代金に含まれております」</span></td></tr>
-<tr><th>紙の教材</th><td>インプット128ページ<br>アウトプット38ページ<br>過去問10回分<br>解答解説（二種110ページ）</td><td>テキスト・過去問集・模擬試験・一問一答<br><span class="note">第二種は各1冊。ページ数の表示なし</span></td></tr>
-<tr><th>講義の長さ<br>（第二種）</th><td>約7時間</td><td>約9時間<br><span class="note">うち模試の解説 約3時間</span></td></tr>
-<tr><th>見られる期間</th><td>購入日から6か月</td><td>申込日から180日（約6か月）</td></tr>
-<tr><th>倍速再生</th><td>表示なし</td><td>9段階</td></tr>
-<tr><th>持ち出し</th><td>音声のダウンロード</td><td>アプリで講義をダウンロード</td></tr>
-<tr><th>質問</th><td>10回まで無料<br><span class="note">超えると1回500円</span></td><td>10回まで<br><span class="note">サービス名 KIKERUKUN</span></td></tr>
-<tr><th>返金保証</th><td><b>30日間あり</b></td><td>表示なし<br><span class="note">合格特典は別の話</span></td></tr>
-<tr><th>合格特典</th><td>表示なし<br><span class="note">かわりに、不合格なら質問回数が戻ります</span></td><td><b>全額返金</b><br><span class="note">条件が重い。上に書きました</span></td></tr>
-<tr><th>無料で試せるか</th><td>「サンプル動画をご視聴ください」という案内はあるが、見る場所と条件の表示が見つからず</td><td>サンプル講義＋テキストデータ 0円</td></tr>
-<tr><th>割引</th><td>見つからず<br><span class="note">2026年11月29日に講座ページとトップを見た範囲</span></td><td>他校乗換10%・再受講10%・受験経験者5%・家族5%など<br><span class="note">購入前の申請が必要・併用不可</span></td></tr>
-<tr><th>支払い</th><td>カード／コンビニ／代引／ネットバンキング／Amazon</td><td>カード／銀行振込／教育ローン／コンビニ／ペイジー<br><span class="note">※教育クレジットローン（分割）を使うと「一切の解約ができません」と書かれています</span></td></tr>
-</table></div>
-<p class="note">「表示なし」「見つからず」は、2026年11月29日に見た範囲でその項目が見つからなかった、という意味です。やっていない、という意味ではありません。</p>
-</div></details>
-
-<details><summary>「最後までやり切れるか」で見るなら</summary><div class="inner">
-<p>働きながら受けるなら、教材の量よりも<b>最後までたどり着けるか</b>の方が効くと思います。公式サイトに書いてある範囲で、そこに関わる所だけ並べます。</p>
-<div class="scroll"><table class="cmp">
-<tr><th></th><th>SAT</th><th>アガルート</th></tr>
-<tr><th>見られる期間</th><td>購入日から6か月</td><td>申込日から180日（約6か月）<br><span class="note">※ほぼ同じ長さです</span></td></tr>
-<tr><th>質問できる回数</th><td>10回まで無料。超えると1回500円</td><td>受講期間中10回まで（オンライン質問サービス）</td></tr>
-<tr><th>落ちた時</th><td><b>不合格通知書を見せると質問できる回数が戻る</b>（視聴期限から6か月の延長つき）</td><td>表示が見つからず<br><span class="note">2026年11月29日に見た範囲</span></td></tr>
-<tr><th>合わなかった時</th><td>30日以内なら返金（条件あり）</td><td>表示が見つからず<br><span class="note">2026年11月29日に見た範囲</span><br>教育クレジットローンを使うと「一切の解約ができません」</td></tr>
-<tr><th>1本の長さ</th><td>表示が見つからず<br><span class="note">2026年11月29日に見た範囲</span></td><td>1チャプター10〜20分</td></tr>
-</table></div>
-<p>見られる期間も質問の回数も、<b>ほぼ同じ</b>です。はっきり差が出たのは<b>落ちた時と、合わなかった時</b>。<b class="mk-y">落ちてもう一度受ける気があるなら、質問できる回数が戻るSATの方が続けやすいと思います。</b></p>
-<p><b>買ってすぐ「合わない」と思った時</b>も、<b>商品が届いてから30日以内</b>にメールか電話で連絡し、有料の講義を見ていなければ返金があるのはSATだけです。アガルートは返金の表示が見つからず、教育クレジットローンを使った場合は「一切の解約ができません」と書かれています。</p>
-<p><b class="mk-y">ただし、落ちた時に戻るのはお金ではありません。</b>戻るのは質問できる回数で、視聴できる期間は<b>延びます</b>（視聴期限から6か月）。SATの30日返金は<b>有料の講義を見ていないこと</b>が条件なので、勉強を始めたあとは使えません。</p>
-<p>逆に、<b>一本一本を短く区切って進めたいならアガルート</b>です。1チャプター10〜20分で、全問題に解説の講義が付きます。やり切れるかどうかを「続けやすさ」で見るなら、ここはアガルートの強みです。</p>
-<p class="note">「表示が見つからず」は、2026年11月29日に見た範囲でその項目が見つからなかった、という意味です。やっていない、という意味ではありません。</p>
-</div></details>
-
-<details><summary>値段が変わるかもしれない話</summary><div class="inner">
-<p>アガルートの講座ページには<b>「販売期間 2026/12/08まで」</b>と出ていました。この日を過ぎると値段が変わる可能性があります。SATのほうは、衛生管理者のページに販売期間の表示はありませんでした。</p>
-<p><b>どちらにもキャンペーンのバナーが出ていました。</b>SATはトップページに「2027年度新教材プレゼントキャンペーン」、アガルートは講座ページの上の方に「会員数30万人突破記念セール実施中！」。ただし<b>どちらも、この講座の値段にどう効くのかが読み取れなかった</b>ので、ここでは中身を書いていません。</p>
-<p><b>どちらも、申し込む画面に出る金額で確かめてください。</b></p>
-</div></details>
-</div>
-
-<h2>申し込む前に</h2>
-
-<div class="svc" id="sat">
-<div class="hd">
-<span class="pr">PR</span>
-<p class="nm">SAT（エスエーティー）</p>
-<p class="sb">現場・技術系の資格と講習にしぼったEラーニング</p>
-</div>
-<div class="bd">
-<p>現場・技術系の資格と講習にしぼったEラーニングです。衛生管理者は第二種のEラーニングが17,380円（税込）＋送料770円。<b>30日間の返金保証</b>があり、質問は10回まで無料。紙の冊子（インプット128ページ・アウトプット38ページ・過去問10回分）が届きます。<b>このサイトの資格のページで、中身をもう少し詳しく書いています。</b></p>
-<a class="btn go" href="https://px.a8.net/svt/ejp?a8mat=4BEPQ4+2HB1IQ+5TRO+5YZ75" rel="sponsored nofollow noopener" target="_blank">SATの公式サイトを見る（PR）<span class="arw">→</span></a>
-<p class="note" style="text-align:center;margin:0">値段・条件は公式サイトの表示で確かめてください</p>
-</div>
-</div>
-
-<div class="svc" id="aga">
-<div class="hd">
-<span class="pr">PR</span>
-<p class="nm">アガルートアカデミー</p>
-<p class="sb">難関資格の通信講座。衛生管理者の講座もある</p>
-</div>
-<div class="bd">
-<p>株式会社アガルートが運営するオンラインの通信講座です。衛生管理者は第二種が26,180円（税込・送料込み・2026/12/08までの表示）。<b>テキスト・過去問集・模擬試験・一問一答</b>が届き、講義は第二種で約9時間、全問題に解説の講義が付きます。9段階の倍速再生と、アプリへのダウンロードに対応。質問は「KIKERUKUN」で10回まで。<b>サンプル講義とテキストのデータを0円で試せます。</b>合格した場合の全額返金の特典がありますが、<b>合格体験記の提出と合格者インタビューへの出演が条件</b>です（上に書きました）。</p>
-<a class="btn go" href="https://px.a8.net/svt/ejp?a8mat=4BGOWK+EFRFW2+44M0+62ENL" rel="sponsored nofollow noopener" target="_blank">アガルートの公式サイトを見る（PR）<span class="arw">→</span></a>
-<p class="note" style="text-align:center;margin:0">値段・特典の条件は公式サイトの表示で確かめてください</p>
-</div>
-</div>
-
-<img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BEPQ4+2HB1IQ+5TRO+5YZ75" alt="">
-<img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGOWK+EFRFW2+44M0+62ENL" alt="">
-
-<p class="note">このページの値段・教材・保証・特典の内容は、<b>2026年11月29日に各社の公式サイトで確認したもの</b>です（値段だけ2026年12月1日にもう一度見て、変わっていないことを確かめました）。中身も値段も変わります。申し込む前に、必ず公式サイトの表示で確かめてください。合格できるかどうかを約束するものではありません。</p>
-
-<nav class="next">
-<p class="ttl">次に読むもの</p>
-<a href="./">
-<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A2 2 0 0 1 7 3h12v15H7a2 2 0 0 0-2 2z"/><path d="M5 19.5A2 2 0 0 1 7 18h12v3H7a2 2 0 0 1-2-1.5z"/><path d="M9 8h6"/></svg></span>
-<span class="tx">SATの中身を、もう少し詳しく<small>値段・返金の条件・申し込んだあとの流れ（PR）</small></span>
-<span class="ar">→</span>
-</a>
-<a href="tenshoku.html">
-<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5h16v12.5H4z"/><path d="M9 7.5V5.2A1.2 1.2 0 0 1 10.2 4h3.6A1.2 1.2 0 0 1 15 5.2V7.5"/><path d="M4 12.5h16"/></svg></span>
-<span class="tx">資格を取ったあと、外ではどう見られるのか<small>製造業の転職エージェントの「無料相談」の中身（PR）</small></span>
-<span class="ar">→</span>
-</a>
-</nav>
-
-<div class="author"><img class="av" src="tetsu-icon.jpg" alt="現場のてつ先輩のアイコン"><div>
-<p class="nm">現場のてつ先輩</p>
-<p class="rl">製造・物流系の現場で25年／40代の会社員</p>
-<p>資格は「会社を出ても通じるか」で選ぶようにしています。</p>
-<div class="sns2">
-<a href="https://www.instagram.com/tetsusenpai_genba/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.05" fill="currentColor" stroke="none"/></svg>Instagram</a>
-<a href="https://www.threads.com/@tetsusenpai_genba" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.6C16.4 4.9 14.5 4 12.2 4 7.6 4 5 7 5 12s2.6 8 7.2 8c2.7 0 4.6-1 5.7-2.9"/><path d="M18.8 14.6c.5-1.3.3-2.6-.6-3.5-1-1-2.7-1.4-4.6-1.2-1.9.2-3 1.1-3 2.4 0 1.4 1.2 2.3 2.9 2.3 2.2 0 3.6-1.3 3.9-3.6"/></svg>Threads</a>
-</div>
-<p class="ai">※このアイコンの絵はAI（生成AI）で作成しています。</p>
-</div></div>
-
-<p class="brand">会社員を続けてもいい。辞めてもいい。<br><b>選べることが大事。</b></p>
-</main>
-
-<footer class="ft">
-<div class="sns-btns">
-<a href="https://www.instagram.com/tetsusenpai_genba/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.05" fill="currentColor" stroke="none"/></svg>Instagram<span class="at">@tetsusenpai_genba</span></a>
-<a href="https://www.threads.com/@tetsusenpai_genba" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 6.6C16.4 4.9 14.5 4 12.2 4 7.6 4 5 7 5 12s2.6 8 7.2 8c2.7 0 4.6-1 5.7-2.9"/><path d="M18.8 14.6c.5-1.3.3-2.6-.6-3.5-1-1-2.7-1.4-4.6-1.2-1.9.2-3 1.1-3 2.4 0 1.4 1.2 2.3 2.9 2.3 2.2 0 3.6-1.3 3.9-3.6"/></svg>Threads<span class="at">@tetsusenpai_genba</span></a>
-</div>
-<p>このサイトにはアフィリエイト広告（PR）を含みます<br>※てつ先輩のアイコンの絵は、AI（生成AI）で作成しています<br><a href="./">資格・講習のページへ</a></p>
+<footer>
+  <b>このページについて</b><br>
+  アフィリエイト広告を含みます。値段・教材・保証の内容は、2026年11月29日と12月1日にSATの公式サイトで確認したものです。中身も値段も変わります。申し込む前に、必ず公式サイトの表示で確かめてください。<br>
+  合格できるかどうかを約束するものではありません。
 </footer>
-</body></html>
+
+</div>
+</body>
+</html>
